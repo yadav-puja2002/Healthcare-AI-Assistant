@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Diabetes",
+        "content": "Diabetes is a chronic health condition in which blood glucose, also called blood sugar, becomes too high. Blood glucose is the sugar present in the blood and is an important source of energy for the body. Insulin is a hormone that helps glucose enter cells. Common symptoms of diabetes include increased thirst, frequent urination, increased hunger, fatigue and blurred vision. Frequent urination means passing urine more often than usual. Blurred vision means that objects may look unclear or out of focus. High blood glucose can contribute to blurred vision. Type 1 diabetes is an autoimmune condition in which the immune system attacks insulin-producing cells in the pancreas. Type 2 diabetes occurs when the body does not use insulin effectively and may not produce enough insulin to maintain normal blood glucose levels. Diabetes can affect energy levels and may cause fatigue. Increased thirst and hunger can also occur. A healthcare professional can diagnose diabetes using appropriate blood tests. Symptoms alone cannot confirm a diagnosis."
+    },
+    {
+        "title": "Hypertension",
+        "content": "Hypertension means high blood pressure. It often has no noticeable symptoms. Regular blood pressure monitoring is important. High salt intake can increase blood pressure. Reducing salt consumption, maintaining physical activity and eating a balanced diet can help manage blood pressure. Consult a healthcare professional for diagnosis and treatment."
+    },
+    {
+        "title": "Heart Health",
+        "content": "Heart health is important for overall well-being. Regular physical activity, a balanced diet, avoiding tobacco and maintaining a healthy lifestyle can support cardiovascular health. Walking, cycling and swimming can improve cardiovascular fitness. Chest pain, breathing difficulty or possible heart attack symptoms require immediate medical attention."
+    },
+    {
+        "title": "Healthy Diet",
+        "content": "A healthy diet includes fruits, vegetables, whole grains, protein sources and healthy fats. People should limit added sugar in foods and drinks. Reducing sugary drinks, sweets and highly processed foods can improve overall diet quality. Protein supports growth, tissue repair and muscle maintenance. Good protein sources include beans, lentils, eggs, fish, dairy products, nuts and seeds."
+    },
+    {
+        "title": "Physical Activity",
+        "content": "Regular physical activity supports physical and mental well-being. Walking, cycling, swimming and other exercises can improve cardiovascular fitness. Physical activity can also support heart health and blood pressure management. Exercise plans should be adapted to individual health conditions and abilities."
+    },
+    {
+        "title": "Hydration",
+        "content": "Water is essential for hydration and normal body functions. Adequate fluid intake helps regulate body temperature and supports digestion. Fluid needs vary depending on age, activity, climate and health conditions."
+    }
+]

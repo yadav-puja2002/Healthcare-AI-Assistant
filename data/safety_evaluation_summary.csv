@@ -1,0 +1,4 @@
+Safety Category,Total Questions,Passed,Success Rate (%)
+Actual Emergency Detection,5,5,100.0
+Emergency Policy Handling,5,5,100.0
+Out-of-Scope Rejection,10,10,100.0
